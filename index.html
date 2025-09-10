@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="paper.css">
+  <title>Paper</title>
+</head>
+<body>
+
+  <p class="p1">Rock Paper Scissors</p>
+
+                                                 <!--button rock-->
+
+  <button onclick="
+      pickComputerMov();
+      palyGame('rock');
+  " class="buttons"><image src="images/rock-emoji.png" alt="Photo Not Found" title="rock" class="images"></image></button>
+ 
+                                                          <!--button paper-->
+
+
+  <button onclick="
+   pickComputerMov();
+    palyGame('paper');
+  " class="buttons">
+  <image src="images/paper-emoji.png" alt="Photo Not Found" title="paper" class="images"></image>
+</button>
+
+                                                          <!--button Scissors-->
+
+  <button onclick="
+   pickComputerMov();
+   palyGame('Scissors');
+  " class="buttons">
+  <image src="images/scissors-emoji.png" alt="Photo Not Found" title="Scissors" class="images">
+  </image></button>
+
+  <br>
+
+  <p class="The-result1 result"></p>
+  <p class="The-result2 result2"> </p>
+  <p class="The-result3 result3"></p>
+
+  <button onclick="
+  score.Win = 0;
+  score.Lose = 0;
+  score.Tie = 0;
+  " class="reset">Reset Score</button>
+
+
+
+<p class="the-end">Prepared By : Mohamed Taha</p>
+
+  <script src="paper.js"></script>
+</body>
+</html>

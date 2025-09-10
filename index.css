@@ -1,0 +1,60 @@
+body{
+  background-color:rgb(25, 25, 25);
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+.p1{
+  font-size:30px;
+  text-align: center;
+  font-weight: bold;
+  animation: changeColors 4s infinite;
+}
+@keyframes changeColors {
+  0%  {color: blue;}
+  25% {color: brown;}
+  50% {color: chartreuse;}
+  75% {color: darkorchid;}
+  100%{color: hotpink;}
+}
+
+
+
+
+.images{
+  height: 50px;
+ cursor: pointer;
+ 
+}
+.buttons{
+  background-color: rgb(25, 25, 25);
+  border: 3px solid white;
+  width:120px;
+  height: 120px;
+  border-radius: 60px;
+  margin:10px;
+  
+}
+.reset{
+  cursor: pointer;
+  padding:10px;
+  border: 2px solid black;
+  border-radius: 30px;
+  margin-top:40px;
+}
+.result{
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 40px;
+}
+.result2{
+  margin-top:50px;
+}
+.result3{
+  margin-top:50px;
+}
+.the-end{
+  margin-top: 100px;
+  font-weight: bold;
+  animation: changeColors 4s infinite;
+}
